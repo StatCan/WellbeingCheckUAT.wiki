@@ -1,10 +1,10 @@
 Notification v1: 
-- Schedule times between Awake Hours and Sleep Hours based on Number of Pings
-- Notification times should be based on the Time Picker selections
-- Native iOS and Android Time Picker (instead of text input)
-- Based on the hour (minutes are disregarded). 
-- Schedules 2 days in advance (current day and the next day)
-- Once a notification is clicked it should open the Survey directly.  
+1. Schedule times between Awake Hours and Sleep Hours based on Number of Pings
+1. Notification times should be based on the Time Picker selections
+1. Native iOS and Android Time Picker (instead of text input)
+1. Based on the hour (minutes are disregarded). 
+1. Schedules 2 days in advance (current day and the next day)
+1. Once a notification is clicked it should open the Survey directly.  
 
 Dashboard v1: 
 -Personnel dashboard (tab mode)
@@ -31,5 +31,5 @@ UX V1:
 
 Note:
 Notification only scheduled for 2 days
-Dashboard graph text and labels still to be finalized with SM/UX 
+Dashboard graph text and labels still to be finalized with SM/UX, Picture size adjustment still in progress
 EQ A&B navigation still not finalize   
