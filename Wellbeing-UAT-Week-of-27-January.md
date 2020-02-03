@@ -31,6 +31,9 @@ UX V1:
 
 Note:
 Notification only scheduled for 2 days
+
 Dashboard graph text and labels still to be finalized with SM/UX
+
 Picture size adjustment still in progress
+
 EQ A&B navigation still not finalize 
