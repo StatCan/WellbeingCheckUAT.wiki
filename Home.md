@@ -8,4 +8,5 @@
 # Release Note:
 * [UAT Week of 27 January](https://github.com/StatCan/WellbeingCheckUAT/wiki/Wellbeing-UAT-Week-of-27-January)
 
+* [UAT Week of 10 February](https://github.com/StatCan/WellbeingCheckUAT/wiki/Wellbeing-UAT-Week-of-10-Feb)
 
