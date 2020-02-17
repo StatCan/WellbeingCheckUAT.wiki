@@ -10,5 +10,5 @@
 
 * [UAT Week of 10 February](https://github.com/StatCan/WellbeingCheckUAT/wiki/Wellbeing-UAT-Week-of-10-Feb)
 
-
 * [UAT Week of 17 February](https://github.com/StatCan/WellbeingCheckUAT/wiki/Wellbeing-UAT-Week-of-17-Feb)
+
