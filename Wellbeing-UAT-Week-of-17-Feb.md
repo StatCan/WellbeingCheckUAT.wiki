@@ -1,0 +1,17 @@
+Notification/Setting Screen:
+
+* Number of pings start from 2-5 and default to 2.
+* Fix for the duplicate notifications
+* Notification Simulator v0.1 for the Methodology team to test the algorithm
+
+Dashboard Graph/WebAPI (this cannot be tested until the cmp database will be implemented): 
+* JWT has been created to get the dashborad data from CMP
+* Saving the images locally after every wellbeing-check questionnaire (minimaze trip to the server)
+EQ Questionnaire :
+
+Logique (Socialdemograph(1 time) / Well-being check multiple times)
+
+
+
+
+
