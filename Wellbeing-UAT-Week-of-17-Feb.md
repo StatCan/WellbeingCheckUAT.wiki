@@ -12,6 +12,7 @@
 ## EQ Questionnaire :
 
 * Logic ot Social demographic one time and Well-being check multiple times
+* Adjust EQ that If you scroll on one question to answer and select "next" the eq scroll to the top 
 
 
 
