@@ -7,7 +7,7 @@
 ## Dashboard Graph/WebAPI:
  (this cannot be tested until the cmp database will be implemented): 
 * JWT has been created to get the dashborad data from CMP
-* Saving the images locally after every wellbeing-check questionnaire (minimaze trip to the server)
+* Saving the images locally after every wellbeing-check questionnaire (minimize trip to the server)
 
 ## EQ Questionnaire :
 
