@@ -82,7 +82,7 @@ I received 6 notifications at the following times:
 
 
 ## Note: 
-There is no need to add a ticket to a feature not delivered yet. 
+There is no need to add a ticket to UAT for a feature not delivered yet. 
 
  
  
