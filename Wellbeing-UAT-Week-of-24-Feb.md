@@ -84,7 +84,8 @@ I received 6 notifications at the following times:
 
 
 ## Note: 
-There is no need to add a ticket to UAT for a feature not delivered yet. 
+* Notification are set to days only
+* There is no need to add a ticket to UAT for a feature not delivered yet. 
 
  
  
