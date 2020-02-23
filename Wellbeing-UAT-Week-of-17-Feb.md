@@ -1,6 +1,6 @@
 
 ## Version:
- Well-being Check 1.0.8
+ Well-being Check 1.0.7
 
 ## System Requirement:
 Support iOS and Android  
