@@ -6,12 +6,14 @@ Support iOS and Android
 * iOS version will be available on TestFlight
 * Android version will be available on [Github]( https://github.com/StatCan/wellBeingCheck/tree/master/Deployment) 
 ## Addition:
-* English/French toggle in setting page
+* Language toggle in setting page
+* EQ language linked to Language in setting page 
 * Saving the number of Notification
 * Saving Waketime and bed time  
 * remove back button from setting screen top left
 * password validation with regular expression (min 8 characters, at least 1 upper case, at least 2 lower case, at least one special character)
 * password information (?) has been added to help users enter strong password 
+
 
 ## Bug fixes: 
 [Fixed ](https://github.com/StatCan/wellBeingCheck/issues/72) Entry Flow #72:
