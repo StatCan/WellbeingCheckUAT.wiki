@@ -3,7 +3,7 @@
 
 ## System Requirement:
 Support iOS and Android  
-* iOS version will be available on TestFlight 
+* iOS version will be available on TestFlight
 * Android version will be available on [Github]( https://github.com/StatCan/wellBeingCheck/tree/master/Deployment) 
 ## Addition:
 * English/French toggle in setting page
