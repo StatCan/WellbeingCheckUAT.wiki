@@ -81,7 +81,8 @@ I received 6 notifications at the following times:
 * Thank you memo to be displayed on homepage for 3 seconds. (Exclude the thank you message)
 
 
-Note: There is no need to add a ticket to a feature not delivered yet. 
+## Note: 
+There is no need to add a ticket to a feature not delivered yet. 
 
  
  
