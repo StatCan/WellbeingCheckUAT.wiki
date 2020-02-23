@@ -34,7 +34,7 @@ Support iOS and Android
 * Language toggle missing from top right corner
 * Content in menu is incorrect (missing email address, website address). Please update to match UX design.
 * "Return" option should be present at bottom right of screen, not top left as "back"
-* phone, email, and website address should be tap to open (Not included )
+* phone, email, and website address should be tap to open (Not included in this release)
 
 
 [Fixed ](https://github.com/StatCan/wellBeingCheck/issues/69) Information Menu #69:
@@ -42,10 +42,10 @@ Support iOS and Android
 * name of menu needs to be revised to Information. Icon needs to be updated as well, as noted in homepage issue. (Not included)
 * Statistics Canada banner too wide, also blurry
 * app logo missing from upper left hand corner
-* language toggle missing from upper right corner (Not Included)
+* language toggle missing from upper right corner (Not Included in this release)
 * "Return" option should be at bottom right of screen, not top left as currently presented with "back"
 * Content should be presented on white background, not app home screen background
-* Content is missing. needs to include FAQ and Getting started information. (Not Included)
+* Content is missing. needs to include FAQ and Getting started information. (Not Included in this release)
 
 [Fixed ](https://github.com/StatCan/wellBeingCheck/issues/67) App Flow, second entry #67
 
@@ -56,7 +56,7 @@ General:
 * Statistics Canada banner is too wide, also blurry
 * Canada banner missing from bottom of page - must be included on both splash page and password page (not included)
 * App icon should be presented on password page
-* Language toggle missing on password page (not Included)
+* Language toggle missing on password page (not Included in this release)
 
 [Fixed ](https://github.com/StatCan/wellBeingCheck/issues/66) Settings menu - customize notifications #66:
 
