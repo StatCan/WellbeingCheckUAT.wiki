@@ -3,9 +3,8 @@
 
 ## System Requirement:
 Support iOS and Android  
-iOS version will be available on TestFlight 
-
-Android version will be available on  https://github.com/StatCan/wellBeingCheck/tree/master/Deployment 
+* iOS version will be available on TestFlight 
+* Android version will be available on [Github]( https://github.com/StatCan/wellBeingCheck/tree/master/Deployment) 
 ## Addition:
 * English/French toggle in setting page
 * Saving the number of Notification
@@ -16,6 +15,7 @@ Android version will be available on  https://github.com/StatCan/wellBeingCheck/
 
 ## Bug fixes: 
 [Fixed ](https://github.com/StatCan/wellBeingCheck/issues/72) Entry Flow #72:
+
 [Fixed ](https://github.com/StatCan/wellBeingCheck/issues/73) Settings Menu #73:
  (exclude terms and conditions link)
 
@@ -36,7 +36,6 @@ Android version will be available on  https://github.com/StatCan/wellBeingCheck/
 * "Return" option should be present at bottom right of screen, not top left as "back"
 * phone, email, and website address should be tap to open (Not included )
 
-https://github.com/StatCan/wellBeingCheck/issues/69
 
 [Fixed ](https://github.com/StatCan/wellBeingCheck/issues/69) Information Menu #69:
 
