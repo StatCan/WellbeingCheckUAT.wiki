@@ -1,3 +1,13 @@
+
+## Version:
+ Well-being Check 1.0.8
+
+## System Requirement:
+Support iOS and Android  
+* iOS version will be available on TestFlight
+* Android version will be available on [Github]( https://github.com/StatCan/wellBeingCheck/tree/master/Deployment) 
+
+## Addition:
 ## Notification/Setting Screen:
 
 * Number of pings start from 2-5 and default to 2.
