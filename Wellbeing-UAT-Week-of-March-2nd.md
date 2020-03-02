@@ -21,10 +21,11 @@ In order to download the file you need to have a GitHub account :
 * Language toggle in every page
 * Bilingual content
 * Splash Screen
-* Static graph based on UX and Mock data
+* Static graph based on UX and Mock data: Statics Graph will be available after the user compete socio-demography and Well-being Check at least one time)
+
 * Icons in Settings screen
 * Terms and Conditions link on Settings Screen
-* Backend UAT environment has been added to use for QDRC testing (EQ/CMP)
+* Backend UAT environment has been created to use for QDRC testing (EQ/CMP)
 
 ## Bug fixes: 
 
@@ -53,4 +54,5 @@ In order to download the file you need to have a GitHub account :
 ## Note: 
 * Notification are set to 2 days only
 * There is no need to add a ticket to UAT for a feature not delivered yet. 
-* the reset password functionality not included in this release
+* The reset password functionality not included in this release
+* The selection probability not included in this release
