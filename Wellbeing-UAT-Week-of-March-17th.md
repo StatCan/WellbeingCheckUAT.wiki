@@ -29,7 +29,6 @@ In order to download the file you need to have a GitHub account :
 * [Fixed](https://github.com/StatCan/wellBeingCheck/issues/123) Contact us : button Text not centered in French #123
 * [Fixed](https://github.com/StatCan/wellBeingCheck/issues/124) Contact us: Typo #124
 
-
 ## Improvement:
  
 ## Note: 
