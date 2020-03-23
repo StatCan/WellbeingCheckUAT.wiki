@@ -23,7 +23,7 @@ In order to download the file you need to have a GitHub account :
 * [addition](https://github.com/StatCan/wellBeingCheck/issues/129) Password : hidden characters feature #129:
 
 https://github.com/StatCan/wellBeingCheck/issues/35
-* [addition] WebAPI work has been done:
+* [addition] CMP and WebAPI backend work has been done (cannot be tested until the frontend will be done)
 
 ## Bug fixes: 
 * [Fixed](https://github.com/StatCan/wellBeingCheck/issues/152) Reset Password bouncing back to login #152:
