@@ -1,0 +1,47 @@
+## Version:
+ Well-being Check 1.1.4
+
+## System Requirement:
+Support iOS and Android  
+* iOS version will be available on TestFlight
+* Android version will be available on [Github]( https://github.com/StatCan/wellBeingCheck/tree/master/Deployment) 
+
+This for the release of the testers that use android version of the application.
+In order to download the file you need to have a GitHub account : 
+
+1.	Uninstall the previous version of Well-being Check 
+2.	Please click on the link  Android download 
+3.	Click on the download button 
+4.	You need to accept the access to the download folder
+5.	The file will be saved in the download folder of your phone
+6.	Browse to the download folder (My files\download\WellBeingCheck-1-1-4-signed.apk) 
+7.	Click on the wellbeing check file to install. 
+
+## Addition:
+* [addition](https://github.com/StatCan/wellBeingCheck/issues/5) App Store deployment: first application has been approved app #5:
+
+* [addition](https://github.com/StatCan/wellBeingCheck/issues/129) Password : hidden characters feature #129:
+
+https://github.com/StatCan/wellBeingCheck/issues/35
+* [addition] WebAPI work has been done:
+
+## Bug fixes: 
+* [Fixed](https://github.com/StatCan/wellBeingCheck/issues/152) Reset Password bouncing back to login #152:
+
+* [Fixed](https://github.com/StatCan/wellBeingCheck/issues/146) Terms and conditions - text formatting #146:
+
+* [Fixed](https://github.com/StatCan/wellBeingCheck/issues/147) Getting started - text formatting #147:
+
+* [Fixed](https://github.com/StatCan/wellBeingCheck/issues/150) Dashboard - percentages on overview page #150:
+
+* [Fixed](https://github.com/StatCan/wellBeingCheck/issues/149)  Splash page banners #149:
+
+* [Fixed](https://github.com/StatCan/wellBeingCheck/issues/151) Dashboard - logo and settings menu placement #151:
+
+* [Fixed](https://github.com/StatCan/wellBeingCheck/issues/154)  Results - remove "detail" button #154:
+
+## Improvement:
+ 
+## Note: 
+* There is no need to add a ticket to UAT for a feature not delivered yet. 
+
