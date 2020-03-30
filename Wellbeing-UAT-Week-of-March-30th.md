@@ -14,7 +14,7 @@ In order to download the file you need to have a GitHub account :
 3.	Click on the download button 
 4.	You need to accept the access to the download folder
 5.	The file will be saved in the download folder of your phone
-6.	Browse to the download folder (My files\download\WellBeingCheck-1-1-4-signed.apk) 
+6.	Browse to the download folder (My files\download\WellBeingCheck-1-1-5-signed.apk) 
 7.	Click on the wellbeing check file to install. 
 
 ## Addition:
@@ -53,6 +53,9 @@ https://github.com/StatCan/wellBeingCheck/issues/35
 * [Fixed](https://github.com/StatCan/wellBeingCheck/issues/151) Dashboard - logo and settings menu placement #151:
 
 * [Fixed](https://github.com/StatCan/wellBeingCheck/issues/154)  Results - remove "detail" button #154:
+
+* [Fixed](https://github.com/StatCan/wellBeingCheck/issues/180)  Canada banner on splash page #180:
+
 
 ## Improvement:
  
