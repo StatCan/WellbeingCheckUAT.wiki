@@ -22,9 +22,9 @@ In order to download the file you need to have a GitHub account :
 https://github.com/StatCan/wellBeingCheck/issues/35
 * [addition] CMP and WebAPI backend work has been done (cannot be tested until the frontend will be done) waiting for the frontend service
 
-https://github.com/StatCan/wellBeingCheck/issues/81 CMP: Test User agent coming from Apple device in CMP #104
+[Addition](https://github.com/StatCan/wellBeingCheck/issues/81) FAQ #81
 
-[Addition](https://github.com/StatCan/wellBeingCheck/issues/104)
+[Addition](https://github.com/StatCan/wellBeingCheck/issues/104) CMP: Test User agent coming from Apple device in CMP #104
 
 [Addition](https://github.com/StatCan/wellBeingCheck/issues/150) Dashboard - percentages on overview page #150
 
