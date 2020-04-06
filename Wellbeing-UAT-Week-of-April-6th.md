@@ -21,8 +21,6 @@ In order to download the file you need to have a GitHub account :
 
 [Addition ](https://github.com/StatCan/wellBeingCheck/projects/35) Notifications: Selection probabilities v0.3 #35
 
-https://github.com/StatCan/wellBeingCheck/issues/59
-
 [Addition ](https://github.com/StatCan/wellBeingCheck/projects/183) Architecture Diagram updated 183:
 
 [Addition ](https://github.com/StatCan/wellBeingCheck/projects/17) Selection probability #17
@@ -39,8 +37,10 @@ https://github.com/StatCan/wellBeingCheck/issues/59
 
 * [Fixed](https://github.com/StatCan/wellBeingCheck/issues/159) Revisions to settings menu not saving #152:
 
+* [Fixed](https://github.com/StatCan/wellBeingCheck/projects/59) Notifications: Strategy not respecting settings #59:
+
 ## Improvement:
-[Improvement](https://github.com/StatCan/wellBeingCheck/issues/144) Password Requirement 144#
+[Improvement](https://github.com/StatCan/wellBeingCheck/issues/144) Password Requirement 144#:
  
 ## Note: 
 * There is no need to add a ticket to UAT for a feature not delivered yet. 
