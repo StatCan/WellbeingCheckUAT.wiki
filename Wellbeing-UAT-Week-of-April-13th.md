@@ -23,6 +23,7 @@ In order to download the file you need to have a GitHub account :
 * After Survey A done call notification algo with final date
 
 ## Bug fixes: 
+* [Fixed](https://github.com/StatCan/wellBeingCheck/issues/169) Dashboard access #169:
 ## Improvement:
 ## Note: 
 * There is no need to add a ticket to UAT for a feature not delivered yet. 
