@@ -18,17 +18,11 @@ In order to download the file you need to have a GitHub account :
 7.	Click on the wellbeing check file to install. 
 
 ## Addition:
-
-[Addition ](https://github.com/StatCan/wellBeingCheck/projects/35) Notifications: Selection probabilities v0.3 #35
+* Link between EQ, CMP and Dashboard 
+* Implement notifications every 4 days or until the final date
+* After Survey A done call notification algo with final date
 
 ## Bug fixes: 
-
-* [Fixed](https://github.com/StatCan/wellBeingCheck/issues/170) Unable to turn settings on #170:
-
-* [Fixed](https://github.com/StatCan/wellBeingCheck/issues/178) Time scrolls #178:
-
 ## Improvement:
-[Improvement](https://github.com/StatCan/wellBeingCheck/issues/144) Password Requirement 144#:
- 
 ## Note: 
 * There is no need to add a ticket to UAT for a feature not delivered yet. 
