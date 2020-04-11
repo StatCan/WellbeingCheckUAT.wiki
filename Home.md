@@ -23,3 +23,5 @@
 * [UAT Week of March 30th](https://github.com/StatCan/WellbeingCheckUAT/wiki/Wellbeing-UAT-Week-of-March-30th)
 
 * [UAT Week of April 6th](https://github.com/StatCan/WellbeingCheckUAT/wiki/Wellbeing-UAT-Week-of-April-6th)
+
+* [UAT Week of April 6th](https://github.com/StatCan/WellbeingCheckUAT/wiki/Wellbeing-UAT-Week-of-April-13th)
