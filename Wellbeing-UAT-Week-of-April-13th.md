@@ -24,6 +24,9 @@ In order to download the file you need to have a GitHub account :
 
 ## Bug fixes: 
 * [Fixed](https://github.com/StatCan/wellBeingCheck/issues/169) Dashboard access #169:
+* [Fixed](https://github.com/StatCan/wellBeingCheck/issues/69) Information Menu #69:
+
+
 ## Improvement:
 ## Note: 
 * There is no need to add a ticket to UAT for a feature not delivered yet. 
