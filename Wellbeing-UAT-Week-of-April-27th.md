@@ -27,11 +27,16 @@ Timeout test has been added only to information screen, should be tested before 
 https://github.com/StatCan/wellBeingCheck/issues/193
 https://github.com/StatCan/wellBeingCheck/issues/195
 https://github.com/StatCan/wellBeingCheck/issues/219
+iOS Time picker now it bilingual (pick a time-choisir une heure, confirm-confirmer, cancel-annuler) 
+
 
 
 ## Improvement:
-iOS language picker 
-iOS number of Notifications picker 
+iOS number of Notifications picker now more visible to the user
+iOS language picker now more visible to the user
+
+
+
 ## Note: 
 * There is no need to add a ticket to UAT for a feature not delivered yet. 
 
