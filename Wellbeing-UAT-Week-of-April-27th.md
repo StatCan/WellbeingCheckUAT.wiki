@@ -25,6 +25,7 @@ Timeout test has been added only to information screen, should be tested before 
 
 ## Bug fixes: 
 https://github.com/StatCan/wellBeingCheck/issues/193
+https://github.com/StatCan/wellBeingCheck/issues/195
 
 ## Improvement:
 iOS language picker 
