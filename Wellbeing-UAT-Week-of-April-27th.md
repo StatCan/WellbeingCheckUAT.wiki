@@ -19,6 +19,8 @@ In order to download the file you need to have a GitHub account :
 
 ## Addition:
 * Timeout of 7 min test has been added only to information screen, and EQ screen.
+Simulator: night shift has been added
+https://github.com/StatCan/wellBeingCheck/blob/master/notificationSimulator/NotificationSimulator_v2_1.html
 
 * https://github.com/StatCan/wellBeingCheck/issues/17
 Timeout test has been added only to information screen, should be tested before we go ahead with the full solution
