@@ -18,7 +18,7 @@ In order to download the file you need to have a GitHub account :
 7.	Click on the wellbeing check file to install. 
 
 ## Addition:
-* Timeout of 7 min test has been added only to information screen, and EQ screen
+* Timeout of 7 min test has been added only to information screen, and EQ screen.
 
 * https://github.com/StatCan/wellBeingCheck/issues/17
 Timeout test has been added only to information screen, should be tested before we go ahead with the full solution
@@ -30,12 +30,10 @@ https://github.com/StatCan/wellBeingCheck/issues/219
 iOS Time picker now it bilingual (pick a time-choisir une heure, confirm-confirmer, cancel-annuler) 
 
 
-
 ## Improvement:
-iOS number of Notifications picker now more visible to the user
-iOS language picker now more visible to the user
-
-
+* iOS number of Notifications picker now more visible to the user
+* iOS language picker now more visible to the user
+* Android time picker has been changed to the spinner insted of clock.
 
 ## Note: 
 * There is no need to add a ticket to UAT for a feature not delivered yet. 
