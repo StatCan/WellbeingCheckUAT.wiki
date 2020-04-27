@@ -18,7 +18,7 @@ In order to download the file you need to have a GitHub account :
 7.	Click on the wellbeing check file to install. 
 
 ## Addition:
-[Addition : Time out after 7 min full solution](https://github.com/StatCan/wellBeingCheck/issues/17) 
+[Addition : Time out after 7 min, full solution has been implemented](https://github.com/StatCan/wellBeingCheck/issues/17) 
 
 ## Bug fixes: 
 ## Improvement:
