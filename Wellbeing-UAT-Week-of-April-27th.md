@@ -29,6 +29,7 @@ Timeout test has been added only to information screen, should be tested before 
 https://github.com/StatCan/wellBeingCheck/issues/193
 https://github.com/StatCan/wellBeingCheck/issues/195
 https://github.com/StatCan/wellBeingCheck/issues/219
+https://github.com/StatCan/wellBeingCheck/issues/179
 
 iOS Time picker now it bilingual (pick a time-choisir une heure, confirm-confirmer, cancel-annuler) 
 
