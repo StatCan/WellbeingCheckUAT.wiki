@@ -1,5 +1,5 @@
 ## Version:
- Well-being Check 1.1.9
+ Well-being Check 1.2.0
 
 ## System Requirement:
 Support iOS and Android  
@@ -10,11 +10,11 @@ This for the release of the testers that use android version of the application.
 In order to download the file you need to have a GitHub account : 
 
 1.	Uninstall the previous version of Well-being Check 
-2.	Please click on the link [Android download](https://github.com/StatCan/wellBeingCheck/blob/master/Deployment/WellBeingCheck-1-1-9-signed.apk)
+2.	Please click on the link [Android download](https://github.com/StatCan/wellBeingCheck/blob/master/Deployment/WellBeingCheck-1-2-0-signed.apk)
 3.	Click on the download button 
 4.	You need to accept the access to the download folder
 5.	The file will be saved in the download folder of your phone
-6.	Browse to the download folder (My files\download\WellBeingCheck-1-1-9-signed.apk) 
+6.	Browse to the download folder (My files\download\WellBeingCheck-1-2-0-signed.apk) 
 7.	Click on the wellbeing check file to install. 
 
 ## Addition:
