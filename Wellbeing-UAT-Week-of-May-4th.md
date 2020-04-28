@@ -21,8 +21,9 @@ In order to download the file you need to have a GitHub account :
 [Addition : Time out after 7 min, full solution has been implemented](https://github.com/StatCan/wellBeingCheck/issues/17) 
 
 ## Bug fixes: 
-
 [Fixed back button (Logo on the top left) on the EQ screen](https://github.com/StatCan/wellBeingCheck/issues/226)
+[Language not saving after closing app #172](https://github.com/StatCan/wellBeingCheck/issues/172)
+
 ## Improvement:
 ## Note: 
 * There is no need to add a ticket to UAT for a feature not delivered yet. 
