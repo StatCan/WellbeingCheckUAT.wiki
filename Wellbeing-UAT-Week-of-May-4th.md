@@ -18,13 +18,18 @@ In order to download the file you need to have a GitHub account :
 7.	Click on the wellbeing check file to install. 
 
 ## Addition:
-[Addition : Time out after 7 min, full solution has been implemented](https://github.com/StatCan/wellBeingCheck/issues/17) 
+[Addition : Time out after 7 min, full solution has been implemented](https://github.com/StatCan/wellBeingCheck/issues/17)
+
+Addition : a full Notification Algorithm has been released
+* Schedule Notification for 4 days
+* Schedule Last attempt Notification day 5
+   
 
 ## Bug fixes: 
 * [Fixed: back button (Logo on the top left) on the EQ screen](https://github.com/StatCan/wellBeingCheck/issues/226)
 * [Fixed: Language not saving after closing app #172](https://github.com/StatCan/wellBeingCheck/issues/172)
 * [Fixed: Swipe in results menu #175](https://github.com/StatCan/wellBeingCheck/issues/175)
-
+* [Notification algorithm scheduling #205](https://github.com/StatCan/wellBeingCheck/issues/205)
 
 ## Improvement:
 ## Note: 
