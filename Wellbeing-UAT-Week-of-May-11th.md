@@ -28,6 +28,8 @@ In order to download the file you need to have a GitHub account :
 
 * [Fixed : unable to confirm change in bedtime #161](https://github.com/StatCan/wellBeingCheck/issues/161)
 
+* [Fixed : App-name language in the launch screen. #249](https://github.com/StatCan/wellBeingCheck/issues/249)
+
 ## Improvement:
 ## Note: 
 * There is no need to add a ticket to UAT for a feature not delivered yet. 
