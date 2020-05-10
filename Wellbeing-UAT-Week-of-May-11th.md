@@ -33,6 +33,7 @@ https://github.com/StatCan/wellBeingCheck/blob/master/notificationSimulator/Noti
 
 * [Fixed : App-name language in the launch screen. #249](https://github.com/StatCan/wellBeingCheck/issues/249)
 
+* [Fixed : Change of number of notifications not taking effect #251](https://github.com/StatCan/wellBeingCheck/issues/251)
 ## Improvement:
 ## Note: 
 * There is no need to add a ticket to UAT for a feature not delivered yet. 
