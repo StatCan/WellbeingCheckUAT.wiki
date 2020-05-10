@@ -17,6 +17,9 @@ In order to download the file you need to have a GitHub account :
 6.	Browse to the download folder (My files\download\WellBeingCheck-1-2-2-signed.apk) 
 7.	Click on the wellbeing check file to install. 
 
+## Simulator:
+https://github.com/StatCan/wellBeingCheck/blob/master/notificationSimulator/NotificationSimulator_v2_4.html
+
 ## Addition:
 * [Addition: Revision to wake up and bedtime settings #191](https://github.com/StatCan/wellBeingCheck/issues/191)
    
