@@ -25,7 +25,8 @@ https://github.com/StatCan/wellBeingCheck/blob/master/notificationSimulator/Noti
    
 
 ## Bug fixes: 
-[Random Notifications in hour not only in sharp time #257](https://github.com/StatCan/wellBeingCheck/issues/257)
+[Fixed: Random Notifications in hour not only in sharp time #257](https://github.com/StatCan/wellBeingCheck/issues/257)
+[Fixed: Change of number of notifications not taking effect #251](https://github.com/StatCan/wellBeingCheck/issues/251)
 
 ## Improvement:
 ## Note: 
