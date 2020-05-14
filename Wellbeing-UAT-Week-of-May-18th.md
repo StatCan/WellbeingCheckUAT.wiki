@@ -32,9 +32,10 @@ https://github.com/StatCan/wellBeingCheck/blob/master/notificationSimulator/Noti
 * [Fixed: Italics required in Getting Started #258](https://github.com/StatCan/wellBeingCheck/issues/258)
 * [Fixed: Methodology testing - affected button #253](https://github.com/StatCan/wellBeingCheck/issues/253)
 * [Fixed: session expiry #242](https://github.com/StatCan/wellBeingCheck/issues/242)
-* [Fixed: session expiry #242](https://github.com/StatCan/wellBeingCheck/issues/242)
+
 
 ## Improvement:
+* [Improvement: Immediate validation on password field #264](https://github.com/StatCan/wellBeingCheck/issues/264)
 ## Note: 
 * There is no need to add a ticket to UAT for a feature not delivered yet. 
 
