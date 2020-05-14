@@ -21,12 +21,15 @@ In order to download the file you need to have a GitHub account :
 https://github.com/StatCan/wellBeingCheck/blob/master/notificationSimulator/NotificationSimulator_v2_5.html
 
 ## Addition:
+ 
+## Bug fixes:
 
-   
-
-## Bug fixes: 
-[Fixed: Random Notifications in hour not only in sharp time #257](https://github.com/StatCan/wellBeingCheck/issues/257)
-[Fixed: Change of number of notifications not taking effect #251](https://github.com/StatCan/wellBeingCheck/issues/251)
+* [Fixed: Random Notifications in hour not only in sharp time #257](https://github.com/StatCan/wellBeingCheck/issues/257)
+* [Fixed: Change of number of notifications not taking effect #251](https://github.com/StatCan/wellBeingCheck/issues/251)
+* [Fixed: Remove capitalization in T&C #262](https://github.com/StatCan/wellBeingCheck/issues/262)
+* [Fixed: hyperlinks in T&C #261](https://github.com/StatCan/wellBeingCheck/issues/261)
+* [Fixed: Italics required in T&C #259](https://github.com/StatCan/wellBeingCheck/issues/259)
+* [Fixed: Italics required in Getting Started #258](https://github.com/StatCan/wellBeingCheck/issues/258)
 
 ## Improvement:
 ## Note: 
