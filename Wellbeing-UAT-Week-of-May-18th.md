@@ -30,6 +30,7 @@ https://github.com/StatCan/wellBeingCheck/blob/master/notificationSimulator/Noti
 * [Fixed: hyperlinks in T&C #261](https://github.com/StatCan/wellBeingCheck/issues/261)
 * [Fixed: Italics required in T&C #259](https://github.com/StatCan/wellBeingCheck/issues/259)
 * [Fixed: Italics required in Getting Started #258](https://github.com/StatCan/wellBeingCheck/issues/258)
+* [Fixed: Methodology testing - affected button #253](https://github.com/StatCan/wellBeingCheck/issues/253)
 
 ## Improvement:
 ## Note: 
