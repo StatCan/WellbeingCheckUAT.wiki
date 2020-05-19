@@ -35,3 +35,5 @@
 * [UAT Week of May 11th](https://github.com/StatCan/WellbeingCheckUAT/wiki/Wellbeing-UAT-Week-of-May-11th)
 
 * [UAT Week of May 18th](https://github.com/StatCan/WellbeingCheckUAT/wiki/Wellbeing-UAT-Week-of-May-18th)
+
+* [UAT Week of May 25th](https://github.com/StatCan/WellbeingCheckUAT/wiki/Wellbeing-UAT-Week-of-May-25th)
