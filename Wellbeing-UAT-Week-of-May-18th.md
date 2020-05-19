@@ -32,7 +32,8 @@ https://github.com/StatCan/wellBeingCheck/blob/master/notificationSimulator/Noti
 * [Fixed: Italics required in Getting Started #258](https://github.com/StatCan/wellBeingCheck/issues/258)
 * [Fixed: Methodology testing - affected button #253](https://github.com/StatCan/wellBeingCheck/issues/253)
 * [Fixed: session expiry #242](https://github.com/StatCan/wellBeingCheck/issues/242)
-* [Fixed: ](https://github.com/StatCan/wellBeingCheck/issues/269)
+* [Fixed: Revision to do not disturb #269 ](https://github.com/StatCan/wellBeingCheck/issues/269)
+* [Fixed: Notifications received when settings toggle off #271](https://github.com/StatCan/wellBeingCheck/issues/271)
 
 
 ## Improvement:
