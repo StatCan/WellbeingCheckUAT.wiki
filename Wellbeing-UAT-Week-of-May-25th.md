@@ -21,7 +21,7 @@ In order to download the file you need to have a GitHub account :
 https://github.com/StatCan/wellBeingCheck/blob/master/notificationSimulator/NotificationSimulator_v2_5.html
 
 ## Addition:
- 
+ https://github.com/StatCan/wellBeingCheck/issues/136
 ## Bug fixes:
 
 
