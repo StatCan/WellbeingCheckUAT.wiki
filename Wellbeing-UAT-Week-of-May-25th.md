@@ -23,7 +23,10 @@ https://github.com/StatCan/wellBeingCheck/blob/master/notificationSimulator/Noti
 ## Addition:
  https://github.com/StatCan/wellBeingCheck/issues/136
 ## Bug fixes:
-
+* [Fixed: Revise font format in Contact menu #277](https://github.com/StatCan/wellBeingCheck/issues/277)
+* [Fixed: Truncation of text in results menu #241](https://github.com/StatCan/wellBeingCheck/issues/241)
+* [Fixed: Reorder of Results screens #276](https://github.com/StatCan/wellBeingCheck/issues/276)
+* [Fixed: Methodologist Testing - validate check not adding up #197](https://github.com/StatCan/wellBeingCheck/issues/197)
 
 ## Improvement:
 
