@@ -20,6 +20,7 @@ In order to download the file you need to have a GitHub account :
 ## Simulator:
 ## Addition:
 ## Bug fixes:
+[Fixed: Notification strategy issues #141](https://github.com/StatCan/wellBeingCheck/issues/141)
 ## Improvement:
 [Body text in info menu and contact us menu #281](https://github.com/StatCan/wellBeingCheck/issues/281)
 ## Note: 
