@@ -21,8 +21,10 @@ In order to download the file you need to have a GitHub account :
 ## Addition:
 ## Bug fixes:
 [Fixed: Notification strategy issues #141](https://github.com/StatCan/wellBeingCheck/issues/141)
+
 ## Improvement:
-[Body text in info menu and contact us menu #281](https://github.com/StatCan/wellBeingCheck/issues/281)
+* [Body text in info menu and contact us menu #281](https://github.com/StatCan/wellBeingCheck/issues/281)
+* [Placement of logo on login screen #268](https://github.com/StatCan/wellBeingCheck/issues/268)
 ## Note: 
 * There is no need to add a ticket to UAT for a feature not delivered yet. 
 
