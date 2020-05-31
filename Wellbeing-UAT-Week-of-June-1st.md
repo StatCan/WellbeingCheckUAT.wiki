@@ -19,7 +19,7 @@ In order to download the file you need to have a GitHub account :
 
 ## Simulator:
 ## Addition:
-* [Application FAQ #234, Final text has added and formated](https://github.com/StatCan/wellBeingCheck/issues/234)
+* [Addition: Application FAQ #234, Final text has added and formated](https://github.com/StatCan/wellBeingCheck/issues/234)
 ## Bug fixes:
 * [Fixed: Notification strategy issues #141](https://github.com/StatCan/wellBeingCheck/issues/141)
 * [Fixed: Manage Timeout #17](https://github.com/StatCan/wellBeingCheck/issues/17)
