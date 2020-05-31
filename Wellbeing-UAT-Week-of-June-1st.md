@@ -23,6 +23,7 @@ In order to download the file you need to have a GitHub account :
 ## Bug fixes:
 * [Fixed: Notification strategy issues #141](https://github.com/StatCan/wellBeingCheck/issues/141)
 * [Fixed: Manage Timeout #17](https://github.com/StatCan/wellBeingCheck/issues/17)
+* [Fixed: Received too many notification #280](https://github.com/StatCan/wellBeingCheck/issues/280)
 
 ## Improvement:
 * [Body text in info menu and contact us menu #281](https://github.com/StatCan/wellBeingCheck/issues/281)
