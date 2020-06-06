@@ -24,6 +24,11 @@ In order to download the file you need to have a GitHub account :
 * [Fixed: Notification strategy issues #141](https://github.com/StatCan/wellBeingCheck/issues/141)
 * [Fixed: Manage Timeout #17](https://github.com/StatCan/wellBeingCheck/issues/17)
 * [Fixed: Received too many notification #280](https://github.com/StatCan/wellBeingCheck/issues/280)
+* [Fixed: Settings menu - Return button #288](https://github.com/StatCan/wellBeingCheck/issues/288)
+* [Fixed: Information Menu frozen #287](https://github.com/StatCan/wellBeingCheck/issues/287)
+* [Fixed: Contact Us frozen #286](https://github.com/StatCan/wellBeingCheck/issues/286)
+* [Fixed: Results menu frozen #285](https://github.com/StatCan/wellBeingCheck/issues/285)
+* [Start button disabled #284](https://github.com/StatCan/wellBeingCheck/issues/284)
 
 ## Improvement:
 * [Body text in info menu and contact us menu #281](https://github.com/StatCan/wellBeingCheck/issues/281)
