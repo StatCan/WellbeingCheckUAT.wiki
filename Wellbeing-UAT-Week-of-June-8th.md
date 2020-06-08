@@ -30,6 +30,7 @@ In order to download the file you need to have a GitHub account :
 * [Fixed: Results menu frozen #285](https://github.com/StatCan/wellBeingCheck/issues/285)
 * [Start button disabled #284](https://github.com/StatCan/wellBeingCheck/issues/284)
 * [Add line spacing between security questions #192](https://github.com/StatCan/wellBeingCheck/issues/192)
+* [EQ: Questionnaire screen presentation #58](https://github.com/StatCan/wellBeingCheck/issues/58)
 
 ## Improvement:
 * [Body text in info menu and contact us menu #281](https://github.com/StatCan/wellBeingCheck/issues/281)
