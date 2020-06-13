@@ -41,3 +41,5 @@
 * [UAT Week of June 1st](https://github.com/StatCan/WellbeingCheckUAT/wiki/Wellbeing-UAT-Week-of-June-1st)
 
 * [UAT Week of June 8th](https://github.com/StatCan/WellbeingCheckUAT/wiki/Wellbeing-UAT-Week-of-June-8th)
+
+* [UAT Week of June 15th](https://github.com/StatCan/WellbeingCheckUAT/wiki/Wellbeing-UAT-Week-of-June-15th)
