@@ -20,24 +20,36 @@ In order to download the file you need to have a GitHub account :
 Google Play Console:
 Follow Below Steps to Enable Internal App Sharing
 
-Step 1: Open Play store.
+1. On your phone 
+1. Open the Play Store .
+1. Tap Menu Menu > Settings.
+1. In the “About” section, tap the Play Store version 7 times.
+1. After the Internal app sharing setting appears, tap the switch to turn on internal app sharing.
+1. Tap Turn on.
 
-Step 2: Navigate to Setting. (Inside navigation drawer of play store)
-
-Step 3: Enable Developer Options. (This is similar to enabling Developer Options within the Android Settings app. Tap seven times on the Play Store Version)
-
-Step 4: Once you get the “You are now a developer!” prompt, you will see the “Internal App Sharing” option pop up on your device. 
-Enabling Internal App Sharing will display a warning regarding the internal test nature of the apps that you can now download. 
 
 ## Simulator:
+https://github.com/StatCan/wellBeingCheck/blob/master/notificationSimulator/NotificationSimulator_v2_9.html
 
 ## Addition:
 
 ## Bug fixes:
-* [Fixed: Notification strategy issues #141](https://github.com/StatCan/wellBeingCheck/issues/141)
+[Fixed: Dashboard language changes #282](https://github.com/StatCan/wellBeingCheck/issues/282)
+[Fixed: Revision to ISR #307](https://github.com/StatCan/wellBeingCheck/issues/307)
+[Fixed: Correction to Autorisation et confidentialite #306](https://github.com/StatCan/wellBeingCheck/issues/306)
+[Fixed: Titles for graphs in results menu #305](https://github.com/StatCan/wellBeingCheck/issues/305)
+[Fixed: Revision to y axis label in results menu #304](https://github.com/StatCan/wellBeingCheck/issues/304)
+[Fixed: Revision to sentiment labels in Results menu #303](https://github.com/StatCan/wellBeingCheck/issues/303)
+[Fixed: Revise order of overview graph in Results menu #302](https://github.com/StatCan/wellBeingCheck/issues/302)
+[Fixed: Revise results menu entry message #301](https://github.com/StatCan/wellBeingCheck/issues/301)
+[Fixed: Revise homepage message #300](https://github.com/StatCan/wellBeingCheck/issues/300)
+[Fixed: Boundary of start button #298](https://github.com/StatCan/wellBeingCheck/issues/298)
+[Fixed: Time out](https://github.com/StatCan/wellBeingCheck/issues/296)
+
 
 ## Improvement:
-
+[Improvement: Methodology Request - Improvements to simulator #299](https://github.com/StatCan/wellBeingCheck/issues/299)
+[Improvement: Revise timeout message #295](https://github.com/StatCan/wellBeingCheck/issues/295)
 ## Note: 
 
 * There is no need to add a ticket to UAT for a feature not delivered yet. 
