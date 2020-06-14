@@ -46,7 +46,7 @@ https://github.com/StatCan/wellBeingCheck/blob/master/notificationSimulator/Noti
 * [Fixed: Revise results menu entry message #301](https://github.com/StatCan/wellBeingCheck/issues/301)
 * [Fixed: Revise homepage message #300](https://github.com/StatCan/wellBeingCheck/issues/300)
 * [Fixed: Boundary of start button #298](https://github.com/StatCan/wellBeingCheck/issues/298)
-* [Fixed: Time out](https://github.com/StatCan/wellBeingCheck/issues/296)
+* [Fixed: Time out 296](https://github.com/StatCan/wellBeingCheck/issues/296)
 * [Fixed: Loading delay #293](https://github.com/StatCan/wellBeingCheck/issues/293)
 * [Fixed: Dashboard Graph missing on IPad #292](https://github.com/StatCan/wellBeingCheck/issues/292)
 
