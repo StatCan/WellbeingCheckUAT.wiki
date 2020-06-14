@@ -5,7 +5,7 @@
 Support iOS and Android  
 * iOS version will be available on TestFlight
 * Android version will be available on [Github]( https://github.com/StatCan/wellBeingCheck/tree/master/Deployment) 
-
+## APK from Github:
 This for the release of the testers that use android version of the application.
 In order to download the file you need to have a GitHub account : 
 
@@ -16,6 +16,8 @@ In order to download the file you need to have a GitHub account :
 5.	The file will be saved in the download folder of your phone
 6.	Browse to the download folder (My files\download\WellBeingCheck-1-3-0-signed.apk) 
 7.	Click on the wellbeing check file to install. 
+
+## APK from Google Play Console:
 
 Google Play Console:
 Follow Below Steps to Enable Internal App Sharing
@@ -34,17 +36,19 @@ https://github.com/StatCan/wellBeingCheck/blob/master/notificationSimulator/Noti
 ## Addition:
 
 ## Bug fixes:
-[Fixed: Dashboard language changes #282](https://github.com/StatCan/wellBeingCheck/issues/282)
-[Fixed: Revision to ISR #307](https://github.com/StatCan/wellBeingCheck/issues/307)
-[Fixed: Correction to Autorisation et confidentialite #306](https://github.com/StatCan/wellBeingCheck/issues/306)
-[Fixed: Titles for graphs in results menu #305](https://github.com/StatCan/wellBeingCheck/issues/305)
-[Fixed: Revision to y axis label in results menu #304](https://github.com/StatCan/wellBeingCheck/issues/304)
-[Fixed: Revision to sentiment labels in Results menu #303](https://github.com/StatCan/wellBeingCheck/issues/303)
-[Fixed: Revise order of overview graph in Results menu #302](https://github.com/StatCan/wellBeingCheck/issues/302)
-[Fixed: Revise results menu entry message #301](https://github.com/StatCan/wellBeingCheck/issues/301)
-[Fixed: Revise homepage message #300](https://github.com/StatCan/wellBeingCheck/issues/300)
-[Fixed: Boundary of start button #298](https://github.com/StatCan/wellBeingCheck/issues/298)
-[Fixed: Time out](https://github.com/StatCan/wellBeingCheck/issues/296)
+* [Fixed: Dashboard language changes #282](https://github.com/StatCan/wellBeingCheck/issues/282)
+* [Fixed: Revision to ISR #307](https://github.com/StatCan/wellBeingCheck/issues/307)
+* [Fixed: Correction to Autorisation et confidentialite #306](https://github.com/StatCan/wellBeingCheck/issues/306)
+* [Fixed: Titles for graphs in results menu #305](https://github.com/StatCan/wellBeingCheck/issues/305)
+* [Fixed: Revision to y axis label in results menu #304](https://github.com/StatCan/wellBeingCheck/issues/304)
+* [Fixed: Revision to sentiment labels in Results menu #303](https://github.com/StatCan/wellBeingCheck/issues/303)
+* [Fixed: Revise order of overview graph in Results menu #302](https://github.com/StatCan/wellBeingCheck/issues/302)
+* [Fixed: Revise results menu entry message #301](https://github.com/StatCan/wellBeingCheck/issues/301)
+* [Fixed: Revise homepage message #300](https://github.com/StatCan/wellBeingCheck/issues/300)
+* [Fixed: Boundary of start button #298](https://github.com/StatCan/wellBeingCheck/issues/298)
+* [Fixed: Time out](https://github.com/StatCan/wellBeingCheck/issues/296)
+* [Fixed: Loading delay #293](https://github.com/StatCan/wellBeingCheck/issues/293)
+* [Fixed: Dashboard Graph missing on IPad #292](https://github.com/StatCan/wellBeingCheck/issues/292)
 
 
 ## Improvement:
