@@ -42,10 +42,10 @@ https://github.com/StatCan/wellBeingCheck/blob/master/notificationSimulator/Noti
 
 ## Addition:
 ## Bug fixes:
-[Spinning wheel on homepage after questionnaire submission #311](https://github.com/StatCan/wellBeingCheck/issues/311)
-[Issue with Rate notification #310](https://github.com/StatCan/wellBeingCheck/issues/310)
-[Revise timeout time #315](https://github.com/StatCan/wellBeingCheck/issues/315)
-[Correction to password verification #314](https://github.com/StatCan/wellBeingCheck/issues/314)
+* [Spinning wheel on homepage after questionnaire submission #311](https://github.com/StatCan/wellBeingCheck/issues/311)
+* [Issue with Rate notification #310](https://github.com/StatCan/wellBeingCheck/issues/310)
+* [Revise timeout time #315](https://github.com/StatCan/wellBeingCheck/issues/315)
+* [Correction to password verification #314](https://github.com/StatCan/wellBeingCheck/issues/314)
 ## Improvement:
 
 ## Note: 
