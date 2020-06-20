@@ -34,7 +34,7 @@ Follow Below Steps to Enable Internal App Sharing:
 
 ## Install android app: 
 * Open the Email that send to you on Gmail 
-* Click on the link to open the application on Play store 
+* Click on the link to open the application in Play store 
 * Install the application if this is the first time if not just click update
 
 ## Simulator:
@@ -42,7 +42,12 @@ https://github.com/StatCan/wellBeingCheck/blob/master/notificationSimulator/Noti
 
 ## Addition:
 ## Bug fixes:
+[Spinning wheel on homepage after questionnaire submission #311](https://github.com/StatCan/wellBeingCheck/issues/311)
+[Issue with Rate notification #310](https://github.com/StatCan/wellBeingCheck/issues/310)
+[Revise timeout time #315](https://github.com/StatCan/wellBeingCheck/issues/315)
+[Correction to password verification #314](https://github.com/StatCan/wellBeingCheck/issues/314)
 ## Improvement:
+
 ## Note: 
 
 * There is no need to add a ticket to UAT for a feature not delivered yet. 
