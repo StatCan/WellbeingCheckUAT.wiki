@@ -1,5 +1,5 @@
 ## Version:
- Well-being Check 1.3.2
+ Well-being Check 1.3.3
 
 ## System Requirement:
 Support iOS and Android  
@@ -42,6 +42,10 @@ https://github.com/StatCan/wellBeingCheck/blob/master/notificationSimulator/Noti
 
 ## Addition:
 ## Bug fixes:
+* [Revisions to results - seul ou avec d'autres screen #319](https://github.com/StatCan/wellBeingCheck/issues/319)
+* [Methodology Testing - percentages on first day #318](https://github.com/StatCan/wellBeingCheck/issues/318)
+* [Plus and minus signs in results menu #317](https://github.com/StatCan/wellBeingCheck/issues/317)
+* [Time out #296](https://github.com/StatCan/wellBeingCheck/issues/296)
 ## Improvement:
 ## Note: 
 
