@@ -6,7 +6,7 @@ Support iOS and Android
 * iOS version will be available on TestFlight
 ## Install Application from TestFlight 
 1. First accept the invitation from Appstore (an invitation has been send to your Email)
-1. When the invitation accepted by Patricia I’ll be able to add Patricia to TestFlight (an invitation will be send to you from Testflight)
+1. When the invitation accepted I’ll be able to add tester to TestFlight (an invitation will be send to you from Testflight)
 
 You will receive an Email from TestFlight. 
 Steps: 
