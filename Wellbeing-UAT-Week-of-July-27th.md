@@ -1,5 +1,5 @@
 ## Version:
- Well-being Check 1.3.5
+ Well-being Check 1.3.6
 
 ## System Requirement:
 Support iOS and Android  
@@ -37,14 +37,13 @@ Follow Below Steps to Enable Internal App Sharing:
 * Click on the link to open the application in Play store 
 * Install the application if this is the first time if not just click update
 
-## Simulator:
-https://github.com/StatCan/wellBeingCheck/blob/master/notificationSimulator/NotificationSimulator_v2_9.html
-
 ## Addition:
 ## Bug fixes:
-* [Portion of results screens where swipe does not work #176](https://github.com/StatCan/WellbeingCheckUAT/issues/176)
-* [Return banner in results menu #175](https://github.com/StatCan/WellbeingCheckUAT/issues/175)
-* [Android/iOS timepicker language #225](https://github.com/StatCan/wellBeingCheck/issues/225)
+* [In order to investigate further, add a red rectangle border for Portion of results screens where swipe does not work #176](https://github.com/StatCan/WellbeingCheckUAT/issues/176)
+* [Digit missing in android time picker](https://github.com/StatCan/WellbeingCheckUAT/issues/181)
+* [Issues with scrolling in info menu](https://github.com/StatCan/wellBeingCheck/issues/179)
+* [Spinner staying on dashboard screen](https://github.com/StatCan/wellBeingCheck/issues/178)
+* [Update app icon/logo](https://github.com/StatCan/wellBeingCheck/issues/179)
 ## Improvement:
 ## Note: 
 
