@@ -42,7 +42,8 @@ https://github.com/StatCan/wellBeingCheck/blob/master/notificationSimulator/Noti
 
 ## Addition:
 ## Bug fixes:
-
+[Fixed: Correction in FAQ #192](https://github.com/StatCan/WellbeingCheckUAT/issues/192)
+[Fixed: Update app icon/logo #177](https://github.com/StatCan/WellbeingCheckUAT/issues/177)
 ## Improvement:
 ## Note: 
 
