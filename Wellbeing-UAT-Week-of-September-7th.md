@@ -42,11 +42,11 @@ https://github.com/StatCan/wellBeingCheck/blob/master/notificationSimulator/Noti
 
 ## Addition:
 ## Bug fixes:
-[Fixed: Password requirement verification menu #200](https://github.com/StatCan/WellbeingCheckUAT/issues/200)
+* [Fixed: Password requirement verification menu #200](https://github.com/StatCan/WellbeingCheckUAT/issues/200)
 
-[Subject Matter Testing - duplicate notifications #313](https://github.com/StatCan/wellBeingCheck/issues/313)
+* [Subject Matter Testing - duplicate notifications #313](https://github.com/StatCan/wellBeingCheck/issues/313)
 
-[Received too many notification #280](https://github.com/StatCan/wellBeingCheck/issues/280)
+* [Received too many notification #280](https://github.com/StatCan/wellBeingCheck/issues/280)
 ## Improvement:
 ## Note: 
 
