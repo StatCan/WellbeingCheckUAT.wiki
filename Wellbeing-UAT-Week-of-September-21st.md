@@ -42,11 +42,8 @@ https://github.com/StatCan/wellBeingCheck/blob/master/notificationSimulator/Noti
 
 ## Addition:
 
--Concatenated the time on the notification message to check the time when the notification been sent
- 
--Fix for the issue "the questionnaire not been saved"
-
--Info Button added on the Contact us screen to display the scheduled Notifications 
+* Concatenated the time on the notification message to check the time when the notification been sent
+* Info Button added on the Contact us screen to display the scheduled Notifications 
 
 ## Bug fixes:
 [Second submission not registered #202](https://github.com/StatCan/WellbeingCheckUAT/issues/202)
