@@ -58,5 +58,5 @@
 
 * [UAT Week of September 14th](https://github.com/StatCan/WellbeingCheckUAT/wiki/Wellbeing-UAT-Week-of-September-14th)
 
-* [UAT Week of September 14th](https://github.com/StatCan/WellbeingCheckUAT/wiki/Wellbeing-UAT-Week-of-September-21st)
+* [UAT Week of September 21st](https://github.com/StatCan/WellbeingCheckUAT/wiki/Wellbeing-UAT-Week-of-September-21st)
 
