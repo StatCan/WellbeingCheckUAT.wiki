@@ -46,10 +46,10 @@ https://github.com/StatCan/wellBeingCheck/blob/master/notificationSimulator/Noti
 * Info Button added on the Contact us screen to display the scheduled Notifications 
 
 ## Bug fixes:
-[Accessibility Testing : toggle for notifications within settings menu #217](https://github.com/StatCan/WellbeingCheckUAT/issues/217)
-[Accessibility Testing : Format of headings #212](https://github.com/StatCan/WellbeingCheckUAT/issues/212)
-[Terms and Conditions - English #222](https://github.com/StatCan/WellbeingCheckUAT/issues/222)
-[Accessibility testing : Mailing address #208](https://github.com/StatCan/WellbeingCheckUAT/issues/208)
+* [Accessibility Testing : toggle for notifications within settings menu #217](https://github.com/StatCan/WellbeingCheckUAT/issues/217)
+* [Accessibility Testing : Format of headings #212](https://github.com/StatCan/WellbeingCheckUAT/issues/212)
+* [Terms and Conditions - English #222](https://github.com/StatCan/WellbeingCheckUAT/issues/222)
+* [Accessibility testing : Mailing address #208](https://github.com/StatCan/WellbeingCheckUAT/issues/208)
 
 ## Improvement:
 ## Note: 
