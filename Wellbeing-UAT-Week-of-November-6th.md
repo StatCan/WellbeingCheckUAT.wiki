@@ -39,10 +39,9 @@ Addition:
 Concatenated the version on the notification message to check which version of the application belong the notifications
 Info Button added on the Contact us screen to display the scheduled Notifications
 Bug fixes:
-Accessibility Testing : toggle for notifications within settings menu #217
-Accessibility Testing : Format of headings #212
-Terms and Conditions - English #222
-Accessibility testing : Mailing address #208
+    update the rate the applications link #326
+    Functionality issue when updating app #204
+    Not receiving notifications #225
 Improvement:
 Note:
 There is no need to add a ticket to UAT for a feature not delivered yet.
