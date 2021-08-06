@@ -41,7 +41,7 @@ Follow Below Steps to Enable Internal App Sharing:
 ## Addition:
 ## Bug fixes:
 ## Improvement:
-* Change on the graph "Your Feeling by Activity"  to School and Work (Question number 7: Paid work activities, Studying or learning)
+* Change on the graph "Your Feelings by Activity"  by displaying the School and Work separate (Question number 7: Paid work activities, Studying or learning)
 ## Note: 
 
 * There is no need to add a ticket to UAT for a feature not delivered yet. 
