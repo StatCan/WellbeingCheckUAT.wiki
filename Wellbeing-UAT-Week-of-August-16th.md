@@ -40,6 +40,7 @@ Follow Below Steps to Enable Internal App Sharing:
 
 ## Addition:
 ## Bug fixes:
+* [ Number of notifications popup can be closed by clicking outside the popup #342](https://github.com/StatCan/wellBeingCheck/issues/342)
 
 ## Improvement:
 ## Note: 
