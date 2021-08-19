@@ -45,7 +45,7 @@ Follow Below Steps to Enable Internal App Sharing:
 * [ Dashboard 3 - Label Update #274](https://github.com/StatCan/WellbeingCheckUAT/issues/274)
 * [ Dashboard Display Issue #273](https://github.com/StatCan/WellbeingCheckUAT/issues/273)
 * [ Change app name on the stores #345](https://github.com/StatCan/wellBeingCheck/issues/345)
-* [ Change app name on the stores #345](https://github.com/StatCan/WellbeingCheckUAT/issues/277)
+* [ Apple Store and Google Play Screenshots Update #277](https://github.com/StatCan/WellbeingCheckUAT/issues/277)
 
 
 
