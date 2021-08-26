@@ -49,6 +49,8 @@ Follow Below Steps to Enable Internal App Sharing:
 * [ Wait for Notifications #341](https://github.com/StatCan/wellBeingCheck/issues/341)
 * [ App rating #344](https://github.com/StatCan/wellBeingCheck/issues/344)
 * [ Mobile Application Name change #272](https://github.com/StatCan/wellBeingCheck/issues/344)
+* [ Add Trust Centre Link #276](https://github.com/StatCan/WellbeingCheckUAT/issues/276)
+
 
 
 
