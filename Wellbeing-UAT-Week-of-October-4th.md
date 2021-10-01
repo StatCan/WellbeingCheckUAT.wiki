@@ -39,18 +39,7 @@ Follow Below Steps to Enable Internal App Sharing:
 
 
 ## Addition:
-* [ Mobile Application Name change #272](https://github.com/StatCan/WellbeingCheckUAT/issues/272)
 ## Bug fixes:
-* [ Number of notifications popup can be closed by clicking outside the popup #342](https://github.com/StatCan/wellBeingCheck/issues/342)
-* [ Dashboard 3 - Label Update #274](https://github.com/StatCan/WellbeingCheckUAT/issues/274)
-* [ Dashboard Display Issue #273](https://github.com/StatCan/WellbeingCheckUAT/issues/273)
-* [ Change app name on the stores #345](https://github.com/StatCan/wellBeingCheck/issues/345)
-* [ Apple Store and Google Play Screenshots Update #277](https://github.com/StatCan/WellbeingCheckUAT/issues/277)
-* [ Wait for Notifications #341](https://github.com/StatCan/wellBeingCheck/issues/341)
-* [ App rating #344](https://github.com/StatCan/wellBeingCheck/issues/344)
-* [ Mobile Application Name change #272](https://github.com/StatCan/wellBeingCheck/issues/344)
-* [ Add Trust Centre Link #276](https://github.com/StatCan/WellbeingCheckUAT/issues/276
-
 
 ## Improvement:
 ## Note: 
