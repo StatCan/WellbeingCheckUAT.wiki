@@ -70,3 +70,7 @@
 
 * [UAT Week of August 23rd](https://github.com/StatCan/WellbeingCheckUAT/wiki/Wellbeing-UAT-Week-of-August-23rd)
 
+* [UAT Week of October 4th 2021](https://github.com/StatCan/WellbeingCheckUAT/wiki/Wellbeing-UAT-Week-of-October-4th-2021)
+
+
+
