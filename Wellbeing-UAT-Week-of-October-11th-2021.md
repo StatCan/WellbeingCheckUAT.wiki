@@ -40,8 +40,9 @@ Follow Below Steps to Enable Internal App Sharing:
 
 ## Addition:
 ## Bug fixes:
-* [Trust Centre URL Update #280](https://github.com/StatCan/WellbeingCheckUAT/issues/280)
-* [Update FAQ: What data does Vitali-T-Stat collect | Quelles sont les données recueillies par l’application Vitali-T-Stat #279](https://github.com/StatCan/WellbeingCheckUAT/issues/279)
+
+* [Timeout Session Update #356](https://github.com/StatCan/wellBeingCheck/issues/356)
+* [Update the store and the app contact E-mail #355](https://github.com/StatCan/wellBeingCheck/issues/355)
 * [Accessibility issue #354](https://github.com/StatCan/wellBeingCheck/issues/354)
 * [Revert back changes: Dashboard Axis issue #351](https://github.com/StatCan/wellBeingCheck/issues/351)
 * [Revert back changes: Dashboard text changes #349](https://github.com/StatCan/wellBeingCheck/issues/349)
