@@ -1,3 +1,5 @@
+
+
 # UAT Testing steps: 
 1. user need to create an issue using Wellbeing check UAT https://github.com/StatCan/WellbeingCheckUAT
 1. select the issue tab on the top of the screen
@@ -5,6 +7,13 @@
 1. give the issue name and description, attach file, print screen error message to the issue
 1. on the right side of the screen asign the issue to AJBouzidi
 1. Finaly click on submit issue button
+
+# Exit strategy for the Vitali-T App:
+
+https://github.com/StatCan/WellbeingCheckUAT/wiki/Exit-Strategy-for-Vitali-T-app
+
+
+
 # Release Note:
 * [UAT Week of 27 January](https://github.com/StatCan/WellbeingCheckUAT/wiki/Wellbeing-UAT-Week-of-27-January)
 
