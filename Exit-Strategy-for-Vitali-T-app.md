@@ -12,4 +12,6 @@ Promotional text: Add up to 140 characters that describe your brand. You can man
 * https://support.google.com/googleplay/android-developer/answer/9873827?hl=en
 
 # remove the app from the stores
+https://confluenceb.statcan.ca/display/MOBILEAPP/Well-being+Check+Exit+Strategy
+
 
