@@ -7,9 +7,8 @@ Promotional text: Your app’s promotional text appears at the top of the descri
 * https://developer.apple.com/app-store/product-page/
 
 ## Google Play Store: 
-Promotional text: Add up to 140 characters that describe your brand. You can manage and add translations of your promotional text by clicking Add translations.
+Release Note: Add up to 500 characters that describe your release. 
 
-* https://support.google.com/googleplay/android-developer/answer/9873827?hl=en
 
 # remove the app from the stores
 https://confluenceb.statcan.ca/display/MOBILEAPP/Well-being+Check+Exit+Strategy
