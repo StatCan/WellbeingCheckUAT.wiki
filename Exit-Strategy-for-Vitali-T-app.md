@@ -8,6 +8,8 @@ Promotional text: Your app’s promotional text appears at the top of the descri
 
 ## 2. Google Play Store: 
 Release Note: Add up to 500 characters that describe your release. 
+https://support.google.com/googleplay/android-developer/answer/9859350?hl=en
+
 
 
 # remove the app from the stores
